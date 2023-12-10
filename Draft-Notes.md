@@ -1,0 +1,1 @@
+I'm going to try adding some of the text and diagrams I wrote up for the Fairness challenge here. If this is not the right place, I will move to the other repo and its wiki. This is just to get a sense of the tools on GitHub and whether they are worth using for now.
